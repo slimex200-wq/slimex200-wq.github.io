@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reciti 계정 삭제</title>
+  <meta name="description" content="Reciti 계정 및 데이터 삭제 요청">
+  <link rel="canonical" href="https://slimex200-wq.github.io/delete-account/">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080808;
+      --panel: #11110f;
+      --ink: #f4ecdc;
+      --muted: rgba(244, 236, 220, 0.7);
+      --line: rgba(216, 209, 196, 0.16);
+      --accent: #d8d1c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+      line-height: 1.72;
+    }
+    main {
+      width: min(880px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 52px 0 72px;
+    }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    nav a, main a { color: var(--accent); }
+    .brand {
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    article {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: clamp(22px, 4vw, 44px);
+    }
+    h1, h2, h3 {
+      line-height: 1.25;
+      margin: 0 0 16px;
+      letter-spacing: 0;
+    }
+    h1 { font-size: clamp(30px, 6vw, 54px); }
+    h2 { font-size: clamp(21px, 3.2vw, 28px); margin-top: 42px; }
+    h3 { font-size: 18px; margin-top: 28px; }
+    p, ul { margin: 0 0 18px; color: rgba(244, 236, 220, 0.86); }
+    ul { padding-left: 22px; }
+    .table-wrap { overflow-x: auto; margin: 20px 0 28px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      color: rgba(244, 236, 220, 0.86);
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+      vertical-align: top;
+      text-align: left;
+    }
+    th {
+      color: var(--ink);
+      background: rgba(244, 236, 220, 0.06);
+      font-weight: 800;
+    }
+    footer {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Legal navigation">
+      <a href="/privacy/">개인정보처리방침</a>
+      <a href="/terms/">이용약관</a>
+      <a href="/delete-account/">계정 삭제</a>
+      <a href="/support/">지원</a>
+    </nav>
+    <article>
+      <div class="brand">RECITI</div>
+      <h1>계정 삭제 요청</h1>
+<p>Reciti 사용자는 언제든지 계정과 계정에 연결된 앱 데이터를 삭제해 달라고 요청할 수 있습니다.</p>
+<h2>요청 방법</h2>
+<p>아래 이메일 주소로 계정 삭제 요청을 보내 주세요.</p>
+<ul><li>이메일: slimex200@gmail.com</li><li>제목: Reciti 계정 삭제 요청</li><li>포함할 정보:</li><li>앱 이름: Reciti</li><li>로그인에 사용한 제공자: Apple, Google 또는 Kakao</li><li>로그인 이메일 주소. Apple 비공개 릴레이 또는 Kakao 이메일 미제공 계정이면 앱에서 표시되는 계정 정보나 가입 시 사용한 계정을 설명해 주세요.</li></ul>
+<p>계정 소유 확인이 필요하면 추가 확인 절차를 요청할 수 있습니다.</p>
+<h2>삭제되는 데이터</h2>
+<p>계정 삭제가 완료되면 다음 Reciti 데이터가 삭제됩니다.</p>
+<ul><li>Supabase Auth 계정 및 Reciti 프로필</li><li>영수증 OCR 결과, 카테고리, 금액, 날짜, 상호명</li><li>경비 보고서, 참석자 정보, 메모, 카드 마지막 4자리</li><li>Supabase Storage에 저장된 영수증 이미지 및 엑셀 내보내기 파일</li><li>푸시 알림 토큰 및 앱 내 설정</li></ul>
+<h2>보관될 수 있는 데이터</h2>
+<p>다음 데이터는 법적 의무, 보안, 부정 사용 방지, 결제 정산 또는 분쟁 대응을 위해 필요한 기간 동안 보관될 수 있습니다.</p>
+<ul><li>Google Play 또는 Apple App Store가 관리하는 결제 및 구독 거래 기록</li><li>환불, 정산, 세금 또는 회계 처리를 위해 필요한 최소 거래 기록</li><li>보안 로그, 백업, 감사 로그</li></ul>
+<p>백업이나 로그에 남은 데이터는 운영 정책에 따라 순차적으로 삭제되거나 익명화됩니다.</p>
+<h2>처리 기간</h2>
+<p>요청 접수 후 가능한 한 빠르게 처리하며, 일반적으로 30일 이내에 완료합니다. 추가 확인이나 법적 보관 의무가 필요한 경우 처리 기간과 이유를 안내합니다.</p>
+<h2>일부 데이터 삭제</h2>
+<p>앱 안에서 개별 영수증과 보고서를 삭제할 수 있습니다. 계정 전체 삭제가 아니라 특정 영수증, 보고서 또는 내보내기 파일 삭제만 필요한 경우에도 slimex200@gmail.com로 요청할 수 있습니다.</p>
+    </article>
+    <footer>© 2026 Reciti</footer>
+  </main>
+</body>
+</html>
